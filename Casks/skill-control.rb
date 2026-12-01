@@ -1,8 +1,8 @@
 cask "skill-control" do
-  version "1.8.18,71"
-  sha256 "cbd5c75d4e4cc9f9d12b182b2e617309cd8c07ff0b1b9744fc84f929f08f6550"
+  version "1.9.0,85"
+  sha256 "783876b3475e16146bff06357e63360c463a02d402133fbc6e7921a04b9a49cd"
 
-  url "https://skillcontrol.com.br/downloads/Skill-Control-1.8.18-Mac-Apple-Silicon.dmg"
+  url "https://skillcontrol.com.br/downloads/Skill-Control-1.9.0-Mac-Apple-Silicon.dmg"
   name "Skill Control"
   desc "Gerenciador de skills para agentes de IA"
   homepage "https://skillcontrol.com.br"
