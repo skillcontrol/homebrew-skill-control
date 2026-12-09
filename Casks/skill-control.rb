@@ -1,8 +1,8 @@
 cask "skill-control" do
-  version "1.9.0,102"
-  sha256 "28919b3b6998f3a4ec599c1c7bd3530b14ca6122d4cdb1bb4fdd3564ad8eeccd"
+  version "1.9.0,107"
+  sha256 "8206576af51c4f399ffab378ea9b9c274ef4ca8e1da03f1b1ceecaddeb80f183"
 
-  url "https://skillcontrol.com.br/downloads/Skill-Control-1.9.0-102-Mac-Apple-Silicon.dmg"
+  url "https://skillcontrol.com.br/downloads/Skill-Control-1.9.0-107-Mac-Apple-Silicon.dmg"
   name "Skill Control"
   desc "Gerenciador de skills para agentes de IA"
   homepage "https://skillcontrol.com.br"
@@ -48,7 +48,7 @@ cask "skill-control" do
         end
         begin
           binding = { path: installed.realpath.to_s, directory: file_id.call(installed), executable: file_id.call(executable),
-                      code: [[hex].pack("H*")].pack("m0"), version: "1.9.0", build: "102" }
+                      code: [[hex].pack("H*")].pack("m0"), version: "1.9.0", build: "107" }
           mark = JSON.generate({ origin: "homebrew", binding: binding })
           system_command("/usr/bin/xattr", args: ["-w", "br.com.skillcontrol.install-origin.v1", mark, installed], must_succeed: false)
         rescue SystemCallError
